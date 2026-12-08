@@ -8,8 +8,10 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 # CONFIGURAÇÕES
 # =========================================================
 
+import os
+
 HOST = "0.0.0.0"
-PORT = 5000
+PORT = int(os.environ.get("PORT", 5000))
 BANCO = "helpdesk.db"
 
 STATUS = [
