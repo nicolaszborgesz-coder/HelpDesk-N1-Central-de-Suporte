@@ -1,3 +1,5 @@
 
-Flask==3.0.3
-gunicorn==21.2.0
+# HelpDesk N1 - Central de Suporte
+# Projeto desenvolvido com Python puro
+# Utiliza bibliotecas nativas do Python
+# Não requer dependências externas.
