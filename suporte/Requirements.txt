@@ -1,2 +1,8 @@
 Flask==3.0.3
 gunicorn==21.2.0
+# HelpDesk N1 - Central de Suporte
+# Projeto em Python puro, sem frameworks externos
+# Usa apenas bibliotecas que ja vem no Python:
+# sqlite3, datetime, html, urllib, http.server
+# Por isso nao precisa instalar nada.
+# Este arquivo existe apenas para o Render nao dar erro no build.
