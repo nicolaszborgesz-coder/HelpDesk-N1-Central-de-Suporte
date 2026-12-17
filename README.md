@@ -1,63 +1,63 @@
-# 🖥️ HelpDesk N1 — Central de Suporte Técnico
+# 🖥️ HelpDesk N1 — Technical Support Center
 
-Sistema de gerenciamento de chamados desenvolvido em Python e SQLite, com o objetivo de simular o funcionamento de uma Central de Help Desk / Service Desk (Suporte Nível 1).
+A ticket management system developed using Python and SQLite, designed to simulate the operation of a Help Desk / Service Desk (Level 1 Technical Support) environment.
 
-O projeto foi desenvolvido para aplicar conhecimentos de programação, gerenciamento de banco de dados, registro de incidentes e organização de solicitações de suporte técnico em um ambiente simulado.
+The project was developed to apply programming skills, database management, incident registration, and organization of technical support requests in a simulated professional environment.
 
 ---
 
 ## 📊 Dashboard
 
-Painel principal do sistema, permitindo visualizar e acompanhar os chamados registrados, facilitando a organização e o controle das solicitações de suporte.
+The system's main dashboard allows users to view and monitor registered support tickets, making it easier to organize and manage service requests.
 
-![Dashboard do HelpDesk N1](imagens/dashboard.jpeg)
-
----
-
-## 🎫 Abertura de Novo Chamado
-
-Interface para registrar novas solicitações de suporte técnico, permitindo informar o título, cliente, categoria e descrição do problema.
-
-![Abertura de Novo Chamado](imagens/novo-chamado.jpeg)
+![HelpDesk N1 Dashboard](imagens/dashboard.jpeg)
 
 ---
 
-## 📋 Acompanhamento de Chamados
+## 🎫 Creating a New Support Ticket
 
-Visualização do conjunto de chamados registrados no sistema, demonstrando a organização e o acompanhamento das solicitações de atendimento.
+An interface for registering new technical support requests, allowing users to enter the ticket title, customer, category, and problem description.
 
-![Detalhes e acompanhamento dos chamados](imagens/detalhe-chamado.jpeg)
-
----
-
-## ⚙️ Funcionalidades
-
-- Abertura e registro de chamados técnicos.
-- Identificação de clientes.
-- Classificação de solicitações por categoria.
-- Armazenamento persistente utilizando SQLite.
-- Consulta e acompanhamento de chamados.
-- Organização das informações de atendimento.
-- Dashboard para visualização dos chamados.
-- Simulação de processos de suporte técnico N1.
+![Creating a New Support Ticket](imagens/novo-chamado.jpeg)
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## 📋 Ticket Tracking and Management
 
-| Tecnologia | Aplicação |
+A view of all registered support tickets, demonstrating how service requests are organized, monitored, and managed throughout the support process.
+
+![Ticket Details and Tracking](imagens/detalhe-chamado.jpeg)
+
+---
+
+## ⚙️ Features
+
+- Creation and registration of technical support tickets.
+- Customer identification.
+- Classification of requests by category.
+- Persistent data storage using SQLite.
+- Ticket consultation and tracking.
+- Organization of technical support information.
+- Dashboard for monitoring support tickets.
+- Simulation of Level 1 technical support processes.
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Application |
 |---|---|
-| Python | Lógica e processamento da aplicação |
-| SQLite | Armazenamento e gerenciamento de dados |
-| SQL | Consultas e operações no banco de dados |
-| HTML | Estrutura da interface |
-| CSS | Estilização da aplicação |
-| JavaScript | Interatividade |
-| HTTP Server | Comunicação entre navegador e aplicação |
+| Python | Application logic and processing |
+| SQLite | Data storage and management |
+| SQL | Database queries and operations |
+| HTML | User interface structure |
+| CSS | Interface styling |
+| JavaScript | User interface interactivity |
+| HTTP Server | Communication between the browser and the application |
 
 ---
 
-## 📂 Estrutura do Projeto
+## 📂 Project Structure
 
 ```text
 HelpDesk-N1-Central-de-Suporte/
@@ -72,80 +72,80 @@ HelpDesk-N1-Central-de-Suporte/
 └── README.md
 ```
 
-*Observação: a estrutura representa a organização prevista dos arquivos. Ajuste os nomes conforme os arquivos reais do repositório.*
+*Note: This structure represents the expected organization of the project files. Adjust filenames according to the actual repository structure.*
 
 ---
 
-## ▶️ Como Executar o Projeto
+## ▶️ How to Run the Project
 
-### 1. Clone o repositório
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/nicolaszborgesz-coder/HelpDesk-N1-Central-de-Suporte.git
 ```
 
-### 2. Acesse a pasta do projeto
+### 2. Navigate to the project directory
 
 ```bash
 cd HelpDesk-N1-Central-de-Suporte
 ```
 
-### 3. Execute a aplicação
+### 3. Run the application
 
 ```bash
 python helpdesk.py
 ```
 
-### 4. Acesse pelo navegador
+### 4. Open the application in your browser
 
-Abra o endereço local informado pelo servidor ao iniciar a aplicação.
-
----
-
-## 🎯 Objetivo Profissional
-
-Este projeto faz parte da construção do meu portfólio na área de Tecnologia da Informação, com foco no desenvolvimento de conhecimentos relacionados a:
-
-- Suporte Técnico N1.
-- Help Desk e Service Desk.
-- Gerenciamento de chamados e incidentes.
-- Registro e acompanhamento de solicitações.
-- Banco de dados relacionais.
-- Consultas SQL.
-- Desenvolvimento de aplicações com Python.
-- Organização de processos de atendimento técnico.
+Access the local address provided by the server when the application starts.
 
 ---
 
-## 🚀 Melhorias Futuras
+## 🎯 Professional Objective
 
-- Implementação de autenticação de usuários.
-- Diferenciação de permissões entre técnicos e solicitantes.
-- Controle de prioridade dos chamados.
-- Histórico de atendimentos.
-- Indicadores de desempenho e produtividade.
-- Integração com ferramentas de monitoramento, como Zabbix.
-- Aprimoramento do dashboard e dos relatórios.
+This project is part of my professional portfolio in the Information Technology field, focusing on developing practical skills in:
+
+- Level 1 Technical Support.
+- Help Desk and Service Desk operations.
+- Ticket and incident management.
+- Support request registration and tracking.
+- Relational databases.
+- SQL queries.
+- Application development with Python.
+- Organization of technical support workflows.
 
 ---
 
-## 👨‍💻 Desenvolvedor
+## 🚀 Future Improvements
+
+- User authentication implementation.
+- Role-based access control for technicians and requesters.
+- Ticket priority management.
+- Support service history.
+- Performance and productivity indicators.
+- Integration with monitoring tools such as Zabbix.
+- Dashboard and reporting enhancements.
+
+---
+
+## 👨‍💻 Developer
 
 **Nicolas Cardoso Borgesz**
 
-Desenvolvedor Júnior | Python | Java | HTML | CSS | JavaScript
+Junior Developer | Python | Java | HTML | CSS | JavaScript
 
 - **GitHub:** [nicolaszborgesz-coder](https://github.com/nicolaszborgesz-coder)
-- **Portfólio:** [Meu Portfólio](https://nicolaszborgesz-coder.github.io/Portfolio/)
+- **Portfolio:** [My Portfolio](https://nicolaszborgesz-coder.github.io/Portfolio/)
 
 ---
 
-## 📌 Sobre o Projeto
+## 📌 About the Project
 
-Projeto educacional e demonstrativo desenvolvido com o propósito de aplicar conhecimentos técnicos, praticar desenvolvimento de sistemas e construir experiência prática para atuação profissional na área de Tecnologia da Informação.
+An educational and demonstration project developed to apply technical knowledge, practice system development, and build hands-on experience for a professional career in Information Technology.
 
-**Área de interesse:** Suporte Técnico | Help Desk | Service Desk | Analista de Suporte Júnior
+**Area of Interest:** Technical Support | Help Desk | Service Desk | Junior IT Support Analyst
 
 ---
 
-*Desenvolvido por Nicolas Cardoso Borgesz — 2026.*
+*Developed by Nicolas Cardoso Borgesz — 2026.*
